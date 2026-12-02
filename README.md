@@ -27,10 +27,7 @@ More projects are in [my repositories](https://github.com/Xavierete?tab=reposito
 - **GitHub:** [Xavierete](https://github.com/Xavierete)
 - **X:** [XecutiveM](https://x.com/XecutiveM)
 
+
 ## GitHub
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a&icon_color=0969da" />
-  <img alt="GitHub stats for Xavierete" src="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true" />
-</picture>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true&bg_color=00000000&theme=transparent)
