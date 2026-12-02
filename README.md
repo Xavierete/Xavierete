@@ -1,43 +1,36 @@
 # Xavier Moreno Navarro
 
-👋 **Hello there!** I'm **Xavier Moreno Navarro**, an aspiring **iOS engineer** passionate about crafting **intuitive**, **user-friendly** applications. I’m currently delving deeper into **Swift Data** and **SwiftUI** to push the limits of app design.
+iOS engineer building clear, practical apps with Swift and SwiftUI.
 
----
+I want the things I ship to make daily life a little simpler. Right now that means going deeper on SwiftData and the Foundation Models framework.
 
-## 👨‍💻 **About me**
+## Projects
 
-- Constantly learning to improve my craft and create apps that make a difference in users' lives.  
-- **Objective**: To innovate solutions that simplify and enrich daily experiences.
+- **Enumence** — A platform for mathematics education. Digital notebooks that bring together theory, exercises, tests, solutions, and projects for teachers and students.
+- **SkillUp** — An iOS app for practicing soft skills with the Foundation Models framework. In progress.
+- **[StarGuars](https://github.com/Xavierete/StarGuars)** — A Star Wars game written in Swift, updated with Liquid Glass.
+- **[ToDone](https://github.com/Xavierete/ToDone)** — A to-do app built with SwiftUI and SwiftData, updated with Liquid Glass.
 
-## 📡 **Projects**
+More projects are in [my repositories](https://github.com/Xavierete?tab=repositories).
 
-- **Enumence:** Enumence is the service to transform mathematics education. It brings together digital notebooks with theory, exercises, tests, solutions, and projects in one place, designed for teachers and students.
-- **SkillUp:** My next iOS app to learn soft skills in a fun way with a cool design and foundational models framework.
-- **StarGuars:** A fun Star Wars game in Swift, recently updated to Liquid Glass design.
-- **ToDone:** A simple to-do app with the basics of SwiftUi and SwiftData, recently updated to Liquid Glass design.
+## Stack
 
-And more! Look inside my repositories.
+- **Languages:** Swift, Kotlin, Java, Python, PHP, SQL
+- **Frameworks:** SwiftUI, SwiftData, Foundation Models, Laravel
+- **Tools:** Xcode, Git, Cursor, Figma, Visual Studio Code, Rider
+- **Studying:** SwiftData, Foundation Models, mathematics and data
 
----
+## Contact
 
-## 🛠️ **My tech stack**
-- **Languages**: Specially Swift, but also: Python, Kotlin, MySQL, Java, Web, Php, Laravel...
-- **Tools**: Xcode, Git, iWork, Cursor, Figma, Notion & Craft, Visual Studio, Visual Studio Code, Rider, Kotlin Studio...
-- **Currently Learning**: Swift Data, Foundational Models Framework, Maths & Big Data
+- **Email:** [xmnavarro@icloud.com](mailto:xmnavarro@icloud.com)
+- **LinkedIn:** [Xavier Moreno Navarro](www.linkedin.com/in/xavier-moreno-navarro)
+- **GitHub:** [Xavierete](https://github.com/Xavierete)
+- **X:** [XecutiveM](https://x.com/XecutiveM)
 
----
+## GitHub
 
-## 📬 **Get in touch**
-
-Feel free to reach out for collaboration or a friendly chat!  
-- 📧 **Email**: [xmnavarro@icloud.com](mailto:xmnavarro@icloud.com)  
-- 💼 **LinkedIn**: [Xavier Moreno Navarro](https://www.linkedin.com/in/yourprofile)  
-- 🖥️ **GitHub**: [Xavierete](https://github.com/Xavierete)
-- 🖥️ **X**: [XecutiveM](https://x.com/XecutiveM)
-
----
-
-## 📊 **Cool stats**
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&theme=radical)  
-![Profile Views](https://komarev.com/ghpvc/?username=Xavierete&color=brightgreen&style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a&icon_color=0969da" />
+  <img alt="GitHub stats for Xavierete" src="https://github-readme-stats.vercel.app/api?username=Xavierete&show_icons=true&hide_border=true" />
+</picture>
