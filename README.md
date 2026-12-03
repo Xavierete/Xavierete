@@ -32,7 +32,7 @@ I'm currently exploring **SwiftData**, Apple's **Foundation Models framework**, 
 | Project | Description |
 |:---|:---|
 | 🎮 **Spot** | A collection of games, puzzles, and challenges designed to make everyday moments more entertaining. Built for iOS, with a focus on accessibility, engaging gameplay, and user experience. |
-| 🔲 **Quby** | A QR and barcode management app developed alongside Pol Hernández. Fully offline, with tools to scan, create, organize, and export codes. Reached the Top 10 Productivity Apps on the Spanish App Store. |
+| 🔲 **Quby** | A QR and barcode management app developed in collaboration with [@polintosh](https://github.com/polintosh). Fully offline, with tools to scan, create, organize, and export codes. Reached the Top 10 Productivity Apps on the Spanish App Store. |
 | 📐 **Enumence** | A mathematics education platform bringing together digital workbooks, theory, exercises, assessments, solutions, and projects for teachers and students. |
 | 🧠 **SkillUp** | An iOS app for developing and practicing soft skills through AI-powered interactions using Apple's Foundation Models framework. Selected for SSC26. |
 
@@ -42,7 +42,7 @@ I'm currently exploring **SwiftData**, Apple's **Foundation Models framework**, 
 |:---|:---|
 | [🌌 **StarGuars**](https://github.com/Xavierete/StarGuars) | A Star Wars-inspired game built with Swift, featuring a modern interface updated with Liquid Glass. |
 | [✅ **ToDone**](https://github.com/Xavierete/ToDone) | A task management app built with SwiftUI and SwiftData, redesigned with Liquid Glass. |
-| [🏃 **MoveUp**](https://github.com/userAl3x/MoveUp-App) | My final-year project for the Cross-Platform Application Development (DAM) program. A sports discovery and booking platform featuring an iOS app and a Laravel-powered web application. Includes nearby facility discovery, bookings, multi-stop routes, favorites, and an AI assistant powered by Apple's Foundation Models framework. |
+| [🏃 **MoveUp**](https://github.com/userAl3x/MoveUp-App) | Developed in collaboration with [@userAl3x](https://github.com/userAl3x) as my final-year project for the Cross-Platform Application Development (DAM) program. A sports discovery and booking platform featuring an iOS app and a Laravel-powered web application. Includes nearby facility discovery, bookings, multi-stop routes, favorites, and an AI assistant powered by Apple's Foundation Models framework. |
 
 ### 🧪 Other Projects
 
